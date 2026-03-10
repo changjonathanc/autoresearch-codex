@@ -1,0 +1,6 @@
+Current best commit is the current `HEAD` until `results.tsv` proves otherwise.
+
+Steer:
+- Prefer editing `sample_target/candidate.json` over changing harness code.
+- If an improvement is smaller than `0.0010`, consider confirming it before building on it.
+- Favor simpler candidates when scores are close.

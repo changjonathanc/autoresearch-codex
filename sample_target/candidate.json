@@ -1,0 +1,10 @@
+{
+  "width": 320,
+  "depth": 6,
+  "learning_rate": 0.0014,
+  "dropout": 0.10,
+  "residual_scale": 1.00,
+  "activation": "gelu",
+  "use_adapter": false,
+  "adapter_rank": 0
+}
